@@ -1,5 +1,6 @@
 echo "# my-first-github" >> README.md
 git init
+#every time for commit
 git add README.md
 git commit -m "first commit"
 git branch -M main
